@@ -1,70 +1,223 @@
-<h1 align="center">Hi 👋, I'm RAMYASHREE BALASUBRAMANIAN</h1>
-<h3 align="center">AI/ML Student</h3>
+ 
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ramya2829&label=Profile%20views&color=0e75b6&style=flat" alt="ramya2829" /> </p>
+# 👋 Hey, I'm Ramyashree Balasubramanian
 
-- 🔭 I’m currently working on **AI Interview Analysis**
+### AI/ML Explorer | Aspiring Software Developer | Problem Solver
 
-- 🌱 I’m currently learning **AI Tools And Algorithms**
-
-- 💬 Ask me about **Artificial Intelligence, Machine Learning, and AI tools**
-
-- 📫 How to reach me **ramyashree2812@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-<a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> 
-</a> 
-<a href="https://canvasjs.com" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> 
-</a> 
-<a href="https://www.figma.com/" target="_blank" rel="noreferrer"> 
-<img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> 
-</a> 
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> 
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> 
-</a> 
-<a href="https://www.java.com" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> 
-</a> 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> 
-</a> 
-<a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> 
-<img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> 
-</a> 
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> 
-</a> 
-<a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> 
-</a> 
-<a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> 
-</a> 
-<a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> 
-</a> 
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> 
-</a> 
-<a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> 
-<img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> 
-</a> 
-<a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> 
-<img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> 
-</a> 
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=8A63F2&center=true&vCenter=true&width=600&lines=Building+Intelligent+AI+Applications;Exploring+Machine+Learning+%26+Deep+Learning;Turning+Ideas+Into+Real+Projects;Learning+Something+New+Every+Day!" alt="Typing SVG" />
 </p>
 
 <p>
-<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=ramya2829&show_icons=true&locale=en&layout=compact" alt="ramya2829" />
+  <a href="https://github.com/ramya2829">
+    <img src="https://komarev.com/ghpvc/?username=ramya2829&label=PROFILE+VIEWS&color=8957e5&style=for-the-badge" />
+  </a>
+  <a href="https://github.com/ramya2829?tab=followers">
+    <img src="https://img.shields.io/github/followers/ramya2829?style=for-the-badge&color=blue&label=Followers" />
+  </a>
 </p>
 
 <p>
-<img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ramya2829&" alt="ramya2829" />
+  <a href="https://github.com/ramya2829">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/ramyashree-balasubramanian">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:ramyashree2812@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
+
+</div>
+
+---
+
+## 💫 About Me
+
+```yaml
+Name: Ramyashree Balasubramanian
+Education: B.Tech Information Technology
+Role: AI/ML Student & Aspiring Software Developer
+Interests:
+  - Artificial Intelligence
+  - Machine Learning & Deep Learning
+  - Computer Vision
+  - Full Stack Development
+  - Data Structures & Algorithms
+
+Currently Working On: AI Interview Analysis
+Currently Learning: AI Tools, ML Algorithms & Advanced Development
+Goal: Building impactful technology-driven solutions
+```
+
+- 🔭 Working on **AI Interview Analysis**
+- 🌱 Exploring **Artificial Intelligence, Machine Learning and Deep Learning**
+- 👯 Interested in collaborating on innovative AI/ML projects.
+- 💡 Passionate about solving real-world problems through technology.
+- 💬 Ask me about Python, Java, AI/ML and software development.
+- 📫 Reach me at **ramyashree2812@gmail.com**
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### 🤖 AI Interview Analysis
+
+An intelligent AI-based interview assessment system designed to analyze candidate performance and provide personalized feedback.
+
+**Focus:** AI | NLP | Computer Vision
+
+</td>
+<td width="50%">
+
+### 😊 Facial Expression Detection
+
+An AI-powered computer vision project focused on detecting and classifying human facial expressions.
+
+**Focus:** Python | AI | Deep Learning
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 💡 VentureTwin AI
+
+An AI-powered platform concept for intelligent career and entrepreneurial guidance.
+
+**Focus:** AI | Full Stack | Recommendation Systems
+
+</td>
+<td width="50%">
+
+### 🔍 NCO Semantic Search
+
+An intelligent semantic search concept that transforms occupation classification information into searchable knowledge.
+
+**Focus:** NLP | Semantic Search | AI
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js" />
+
+### AI / ML & Data Science
+
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn" />
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+
+### Web Development
+
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express" />
+
+### Database & Developer Tools
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,figma,postman" />
+
+</div>
+
+---
+
+## 🏆 Certifications & Achievements
+
+- 🥇 Oracle Generative AI Professional Learning Path
+- 🏅 NPTEL – Python for Data Science (Elite)
+- 📚 NPTEL – Database Management Systems
+- ☁️ AWS Cloud Support Associate
+- 🎓 NPTEL – Design Thinking: A Primer
+- 🚀 Statathon – Finalist
+- 💻 HackIndia – Participant
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ramya2829&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramya2829&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=ramya2829&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ramya2829&theme=tokyo-night&hide_border=true" />
+
+</div>
+
+---
+
+## 💻 Coding Profiles
+
+<div align="center">
+
+<a href="https://leetcode.com/u/ramyashree2812/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
+
+<a href="https://www.hackerrank.com/ramyashree2812">
+<img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" />
+</a>
+
+<a href="https://www.codechef.com/users/ramyashreeb28">
+<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" />
+</a>
+
+<a href="https://atcoder.jp/users/Ramyashreeb28">
+<img src="https://img.shields.io/badge/AtCoder-222222?style=for-the-badge&logo=atcoder&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**150+ Problems Solved on LeetCode**
+
+</div>
+
+---
+
+## 🌐 Let's Connect
+
+<div align="center">
+
+I'm always interested in learning, collaborating and building innovative projects.
+
+<a href="https://github.com/ramya2829">
+<img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://www.linkedin.com/in/ramyashree-balasubramanian">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="mailto:ramyashree2812@gmail.com">
+<img src="https://img.shields.io/badge/Email-Let's_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+### ✨ "Learning continuously. Building intelligently. Growing every day."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" />
+
+</div>
